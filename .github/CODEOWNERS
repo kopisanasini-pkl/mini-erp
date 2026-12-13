@@ -1,0 +1,41 @@
+# Pemilik kode: pola paling bawah yang cocok yang berlaku.
+# Ganti semua GANTI_... dengan username GitHub asli sebelum push.
+# Setiap modul punya dua pemilik (pemegang modul dan buddy) ditambah mentor,
+# karena pembuat PR tidak bisa meng-approve PR-nya sendiri.
+
+# Bawaan: file bersama (routes, config, migrasi, dan lainnya) boleh di-review siapa saja di tim.
+*                                   @keydito @GANTI_SISWA_A @GANTI_SISWA_B @GANTI_SISWA_C @GANTI_SISWA_D
+
+# Sales: pemilik Siswa A, buddy Siswa B
+/app/Modules/Sales/                 @GANTI_SISWA_A @GANTI_SISWA_B @keydito
+/app/Filament/Resources/Sales/      @GANTI_SISWA_A @GANTI_SISWA_B @keydito
+/tests/Feature/Sales/               @GANTI_SISWA_A @GANTI_SISWA_B @keydito
+/docs/modules/sales.md              @GANTI_SISWA_A @GANTI_SISWA_B @keydito
+
+# Purchasing: pemilik Siswa B, buddy Siswa A
+/app/Modules/Purchasing/            @GANTI_SISWA_B @GANTI_SISWA_A @keydito
+/app/Filament/Resources/Purchasing/ @GANTI_SISWA_B @GANTI_SISWA_A @keydito
+/tests/Feature/Purchasing/          @GANTI_SISWA_B @GANTI_SISWA_A @keydito
+/docs/modules/purchasing.md         @GANTI_SISWA_B @GANTI_SISWA_A @keydito
+
+# Inventory: pemilik Siswa C, buddy Siswa D
+/app/Modules/Inventory/             @GANTI_SISWA_C @GANTI_SISWA_D @keydito
+/app/Filament/Resources/Inventory/  @GANTI_SISWA_C @GANTI_SISWA_D @keydito
+/tests/Feature/Inventory/           @GANTI_SISWA_C @GANTI_SISWA_D @keydito
+/docs/modules/inventory.md          @GANTI_SISWA_C @GANTI_SISWA_D @keydito
+
+# Finance: pemilik Siswa D, buddy Siswa C
+/app/Modules/Finance/               @GANTI_SISWA_D @GANTI_SISWA_C @keydito
+/app/Filament/Resources/Finance/    @GANTI_SISWA_D @GANTI_SISWA_C @keydito
+/tests/Feature/Finance/             @GANTI_SISWA_D @GANTI_SISWA_C @keydito
+/docs/modules/finance.md            @GANTI_SISWA_D @GANTI_SISWA_C @keydito
+
+# Kontrak bersama (kartu stok dan jurnal): dijaga Inventory dan Finance
+/app/Modules/Shared/                @GANTI_SISWA_C @GANTI_SISWA_D @keydito
+/tests/Feature/Shared/              @GANTI_SISWA_C @GANTI_SISWA_D @keydito
+
+# Hanya mentor
+/docs/BLUEPRINT.md                  @keydito
+/docs/adr/                          @keydito
+/.github/                           @keydito
+/scripts/                           @keydito

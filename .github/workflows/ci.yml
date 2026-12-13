@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    # Nama "tests" dipakai di proteksi branch main sebagai status check wajib.
+    name: tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kode
+        uses: actions/checkout@v5
+
+      - name: Siapkan PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3' # samakan dengan versi PHP di Laragon
+          extensions: mbstring, bcmath, intl, pdo_sqlite, sqlite3
+          coverage: none
+
+      - name: Install dependensi PHP
+        run: composer install --no-interaction --prefer-dist --no-progress
+
+      - name: Siapkan Node
+        if: hashFiles('package-lock.json') != ''
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Build aset frontend
+        if: hashFiles('package-lock.json') != ''
+        run: |
+          npm ci
+          npm run build
+
+      - name: Siapkan file .env
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+
+      - name: Cek gaya kode (Pint)
+        run: vendor/bin/pint --test
+
+      - name: Jalankan test
+        run: php artisan test
