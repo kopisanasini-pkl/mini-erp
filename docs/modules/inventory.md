@@ -1,7 +1,7 @@
 # Modul Inventory
 
-- Pemilik: @GANTI_SISWA_C
-- Buddy reviewer: @GANTI_SISWA_D
+- Pemilik: @mnizaradiansyah-cell
+- Buddy reviewer: @levtofer
 
 > Diisi lewat pull request di minggu 5–7. Hapus kalimat petunjuk (diawali "Petunjuk:") setelah bagiannya terisi.
 

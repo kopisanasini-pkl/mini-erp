@@ -6,16 +6,16 @@ Proyek latihan PKL jurusan Rekayasa Perangkat Lunak: mini ERP untuk distributor 
 
 | Modul | Pemilik | Buddy reviewer |
 | --- | --- | --- |
-| Sales | @GANTI_SISWA_A | @GANTI_SISWA_B |
-| Purchasing | @GANTI_SISWA_B | @GANTI_SISWA_A |
-| Inventory | @GANTI_SISWA_C | @GANTI_SISWA_D |
-| Finance | @GANTI_SISWA_D | @GANTI_SISWA_C |
+| Sales | Mikael (@Pl4inzz) | Endrico (@endrico-asterion) |
+| Purchasing | Endrico (@endrico-asterion) | Mikael (@Pl4inzz) |
+| Inventory | Nizar (@mnizaradiansyah-cell) | Hasan (@levtofer) |
+| Finance | Hasan (@levtofer) | Nizar (@mnizaradiansyah-cell) |
 | Mentor | @keydito | |
 
 ## Menjalankan di laptop
 
 ```bash
-gh repo clone NAMA-ORG/mini-erp
+gh repo clone kopisanasini-pkl/mini-erp
 cd mini-erp
 composer install
 cp .env.example .env

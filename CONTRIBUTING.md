@@ -19,7 +19,7 @@ git config --global init.defaultBranch main
 git config --global pull.rebase false
 
 gh auth login            # pilih GitHub.com, HTTPS, lalu login lewat browser
-gh repo clone NAMA-ORG/mini-erp
+gh repo clone kopisanasini-pkl/mini-erp
 cd mini-erp
 
 composer install

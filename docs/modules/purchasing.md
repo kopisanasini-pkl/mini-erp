@@ -1,7 +1,7 @@
 # Modul Purchasing
 
-- Pemilik: @GANTI_SISWA_B
-- Buddy reviewer: @GANTI_SISWA_A
+- Pemilik: @endrico-asterion
+- Buddy reviewer: @Pl4inzz
 
 > Diisi lewat pull request di minggu 5–7. Hapus kalimat petunjuk (diawali "Petunjuk:") setelah bagiannya terisi.
 

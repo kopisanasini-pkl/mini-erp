@@ -1,7 +1,7 @@
 # Modul Finance
 
-- Pemilik: @GANTI_SISWA_D
-- Buddy reviewer: @GANTI_SISWA_C
+- Pemilik: @levtofer
+- Buddy reviewer: @mnizaradiansyah-cell
 
 > Diisi lewat pull request di minggu 5–7. Hapus kalimat petunjuk (diawali "Petunjuk:") setelah bagiannya terisi.
 

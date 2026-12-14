@@ -4,35 +4,35 @@
 # karena pembuat PR tidak bisa meng-approve PR-nya sendiri.
 
 # Bawaan: file bersama (routes, config, migrasi, dan lainnya) boleh di-review siapa saja di tim.
-*                                   @keydito @GANTI_SISWA_A @GANTI_SISWA_B @GANTI_SISWA_C @GANTI_SISWA_D
+*                                   @keydito @Pl4inzz @endrico-asterion @mnizaradiansyah-cell @levtofer
 
 # Sales: pemilik Siswa A, buddy Siswa B
-/app/Modules/Sales/                 @GANTI_SISWA_A @GANTI_SISWA_B @keydito
-/app/Filament/Resources/Sales/      @GANTI_SISWA_A @GANTI_SISWA_B @keydito
-/tests/Feature/Sales/               @GANTI_SISWA_A @GANTI_SISWA_B @keydito
-/docs/modules/sales.md              @GANTI_SISWA_A @GANTI_SISWA_B @keydito
+/app/Modules/Sales/                 @Pl4inzz @endrico-asterion @keydito
+/app/Filament/Resources/Sales/      @Pl4inzz @endrico-asterion @keydito
+/tests/Feature/Sales/               @Pl4inzz @endrico-asterion @keydito
+/docs/modules/sales.md              @Pl4inzz @endrico-asterion @keydito
 
 # Purchasing: pemilik Siswa B, buddy Siswa A
-/app/Modules/Purchasing/            @GANTI_SISWA_B @GANTI_SISWA_A @keydito
-/app/Filament/Resources/Purchasing/ @GANTI_SISWA_B @GANTI_SISWA_A @keydito
-/tests/Feature/Purchasing/          @GANTI_SISWA_B @GANTI_SISWA_A @keydito
-/docs/modules/purchasing.md         @GANTI_SISWA_B @GANTI_SISWA_A @keydito
+/app/Modules/Purchasing/            @endrico-asterion @Pl4inzz @keydito
+/app/Filament/Resources/Purchasing/ @endrico-asterion @Pl4inzz @keydito
+/tests/Feature/Purchasing/          @endrico-asterion @Pl4inzz @keydito
+/docs/modules/purchasing.md         @endrico-asterion @Pl4inzz @keydito
 
 # Inventory: pemilik Siswa C, buddy Siswa D
-/app/Modules/Inventory/             @GANTI_SISWA_C @GANTI_SISWA_D @keydito
-/app/Filament/Resources/Inventory/  @GANTI_SISWA_C @GANTI_SISWA_D @keydito
-/tests/Feature/Inventory/           @GANTI_SISWA_C @GANTI_SISWA_D @keydito
-/docs/modules/inventory.md          @GANTI_SISWA_C @GANTI_SISWA_D @keydito
+/app/Modules/Inventory/             @mnizaradiansyah-cell @levtofer @keydito
+/app/Filament/Resources/Inventory/  @mnizaradiansyah-cell @levtofer @keydito
+/tests/Feature/Inventory/           @mnizaradiansyah-cell @levtofer @keydito
+/docs/modules/inventory.md          @mnizaradiansyah-cell @levtofer @keydito
 
 # Finance: pemilik Siswa D, buddy Siswa C
-/app/Modules/Finance/               @GANTI_SISWA_D @GANTI_SISWA_C @keydito
-/app/Filament/Resources/Finance/    @GANTI_SISWA_D @GANTI_SISWA_C @keydito
-/tests/Feature/Finance/             @GANTI_SISWA_D @GANTI_SISWA_C @keydito
-/docs/modules/finance.md            @GANTI_SISWA_D @GANTI_SISWA_C @keydito
+/app/Modules/Finance/               @levtofer @mnizaradiansyah-cell @keydito
+/app/Filament/Resources/Finance/    @levtofer @mnizaradiansyah-cell @keydito
+/tests/Feature/Finance/             @levtofer @mnizaradiansyah-cell @keydito
+/docs/modules/finance.md            @levtofer @mnizaradiansyah-cell @keydito
 
 # Kontrak bersama (kartu stok dan jurnal): dijaga Inventory dan Finance
-/app/Modules/Shared/                @GANTI_SISWA_C @GANTI_SISWA_D @keydito
-/tests/Feature/Shared/              @GANTI_SISWA_C @GANTI_SISWA_D @keydito
+/app/Modules/Shared/                @mnizaradiansyah-cell @levtofer @keydito
+/tests/Feature/Shared/              @mnizaradiansyah-cell @levtofer @keydito
 
 # Hanya mentor
 /docs/BLUEPRINT.md                  @keydito
