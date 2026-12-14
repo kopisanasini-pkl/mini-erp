@@ -1,5 +1,5 @@
 # Pemilik kode: pola paling bawah yang cocok yang berlaku.
-# Ganti semua GANTI_... dengan username GitHub asli sebelum push.
+
 # Setiap modul punya dua pemilik (pemegang modul dan buddy) ditambah mentor,
 # karena pembuat PR tidak bisa meng-approve PR-nya sendiri.
 
