@@ -11,3 +11,4 @@ Buat file `docs/tim/<username-github-kamu>.md` lewat branch dan pull request. Is
 Mentor menunjuk dua orang. Masing-masing mengubah kalimat di bawah ini lewat branch sendiri, lalu keduanya membuka PR. PR kedua akan konflik: selesaikan bersama.
 
 Minuman favorit tim saat lembur: kopi kapal api.
+Minuman favorit tim saat lembur: es teh.
