@@ -30,8 +30,36 @@
 5. INV-2026-0001
    Alasan: invoice kopi robusta
 
-   ## dokumen sumber departemen saya
-### purchase order
-kolom yang selalu ada: informasi vendor, informasi pelanggan
+## dokumen sumber departemen saya
+### Purchase Order
+Kolom yang selalu ada:
+Nomor PO
+Tanggal
+Pemasok / vendor
+Produk
+Deskripsi
+Kuantitas
+Harga satuan
+Diskon
+Jumlah (per baris)
+Syarat pembayaran
+Tanggal pengiriman
+Alamat tujuan pengiriman
+
 ## tagihan supplier
-kolom yang selalu ada: produk, kuantitas, harga, diskon, pajak, jumlah
+Kolom yang selalu ada:
+Nomor tagihan / faktur
+Nomor referensi PO
+Tanggal tagihan
+Tanggal jatuh tempo
+Pemasok / vendor
+Produk
+Deskripsi
+Kuantitas
+Harga satuan
+Diskon
+Pajak
+Jumlah (per baris)
+Total tagihan
+Sisa tagihan
+Status pembayaran
